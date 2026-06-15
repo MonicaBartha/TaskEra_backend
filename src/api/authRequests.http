@@ -1,0 +1,80 @@
+## AUTHENTICATION
+
+### create account
+POST http://localhost:4000/api/auth/create-account
+Content-Type: application/json
+
+{
+  "name": "Test",
+  "password": "12345678",
+  "password_confirmation": "12345678",
+  "email": "test@email.com"
+}
+
+### confirm account
+POST http://localhost:4000/api/auth/confirm-account
+Content-Type: application/json
+
+{
+  "token": "259451"
+}
+
+### login account
+POST http://localhost:4000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "monica@gmail.com",
+  "password": "password"
+}
+### POST login
+POST http://localhost:4000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "test@gmail.com",
+  "password": "12345678"
+}
+
+### request new confirmation code
+POST http://localhost:4000/api/auth/request-code
+Content-Type: application/json
+
+{
+  "email": "test@gmail.com"
+}
+
+### forgot password
+POST http://localhost:4000/api/auth/forgot-password
+Content-Type: application/json
+
+{
+  "email": "monica@gmail.com"
+}
+
+### reset password - validate token
+POST http://localhost:4000/api/auth/validate-token
+Content-Type: application/json
+
+{
+  "token": "626104"
+}
+
+
+### update password
+POST http://localhost:4000/api/auth/update-password/626104
+Content-Type: application/json
+
+{ 
+ "password": "12345678",
+ "password_confirmation": "12345678"
+}
+
+###
+POST http://localhost:4000/api/auth/check-password
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTU5MTQwZjI3NjNhMTdiNDgwMWY3MSIsImlhdCI6MTc3NTIxNTYwNywiZXhwIjoxNzkwNzY3NjA3fQ.ba0SC-w7PxFieRKU4gxYpXmwYtwcJ5P8S33Jc95gjag
+
+{
+   "password": "password"
+}

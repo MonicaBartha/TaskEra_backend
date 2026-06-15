@@ -1,0 +1,28 @@
+##
+POST http://localhost:4000/api/projects/69af1016bb1606659b598eba/tasks/69cd70e23ae01c86106753f0/notes
+Content-Type: application/json
+
+{
+  "content": "continutul notei"
+}
+
+###
+POST http://localhost:4000/api/projects/69af1016bb1606659b598eba/tasks/69cd70e23ae01c86106753f0/notes
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTU5MTQwZjI3NjNhMTdiNDgwMWY3MSIsImlhdCI6MTc3NTIxNTYwNywiZXhwIjoxNzkwNzY3NjA3fQ.ba0SC-w7PxFieRKU4gxYpXmwYtwcJ5P8S33Jc95gjag
+
+{
+  "content": "continutul notei"
+}
+
+###
+GET http://localhost:4000/api/projects/69af1016bb1606659b598eba/tasks/69cd70e23ae01c86106753f0/notes
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTU5MTQwZjI3NjNhMTdiNDgwMWY3MSIsImlhdCI6MTc3NTIxNTYwNywiZXhwIjoxNzkwNzY3NjA3fQ.ba0SC-w7PxFieRKU4gxYpXmwYtwcJ5P8S33Jc95gjag
+
+###
+DELETE http://localhost:4000/api/projects/69af1016bb1606659b598eba/tasks/69cd70e23ae01c86106753f0/notes/69cfa7f9c5fd1454e43b89f3
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTU5MTQwZjI3NjNhMTdiNDgwMWY3MSIsImlhdCI6MTc3NTIxNTYwNywiZXhwIjoxNzkwNzY3NjA3fQ.ba0SC-w7PxFieRKU4gxYpXmwYtwcJ5P8S33Jc95gjag
+
+

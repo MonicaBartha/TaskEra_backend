@@ -1,0 +1,52 @@
+### POST
+POST http://localhost:4000/api/projects/69b065a858cd9145c36921c8/team/find
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWYxMmVjYmIxNjA2NjU5YjU5OGVjNyIsImlhdCI6MTc3MzE2ODg0MiwiZXhwIjoxNzg4NzIwODQyfQ.suQ26vP9M3jwb9FGscWXIDGIOyM1QtwGt_rsM9rE_JI
+
+{
+  "email": "test@gmail.com"
+}
+
+### POST
+POST http://localhost:4000/api/projects/69b065d558cd9145c36921cd/team
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWYxMmVjYmIxNjA2NjU5YjU5OGVjNyIsImlhdCI6MTc3MzE2ODg0MiwiZXhwIjoxNzg4NzIwODQyfQ.suQ26vP9M3jwb9FGscWXIDGIOyM1QtwGt_rsM9rE_JI
+
+{
+  "id": "69af12ecbb1606659b598ec7"
+}
+### POST
+POST http://localhost:4000/api/projects/69b065d558cd9145c36921cd/team
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWYxMmVjYmIxNjA2NjU5YjU5OGVjNyIsImlhdCI6MTc3MzE2ODg0MiwiZXhwIjoxNzg4NzIwODQyfQ.suQ26vP9M3jwb9FGscWXIDGIOyM1QtwGt_rsM9rE_JI
+
+{
+  "id": "69af12ecbb1606659b598ec7"
+}
+### DELETE
+DELETE http://localhost:4000/api/projects/69b065d558cd9145c36921cd/team
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWYxMmVjYmIxNjA2NjU5YjU5OGVjNyIsImlhdCI6MTc3MzE2ODg0MiwiZXhwIjoxNzg4NzIwODQyfQ.suQ26vP9M3jwb9FGscWXIDGIOyM1QtwGt_rsM9rE_JI
+
+{
+  "id": "69af12ecbb1606659b598ec7"
+}
+
+### GET
+GET http://localhost:4000/api/projects/69b065d558cd9145c36921cd/team
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWYxMmVjYmIxNjA2NjU5YjU5OGVjNyIsImlhdCI6MTc3MzE2ODg0MiwiZXhwIjoxNzg4NzIwODQyfQ.suQ26vP9M3jwb9FGscWXIDGIOyM1QtwGt_rsM9rE_JI
+
+{
+  "id": "69af12ecbb1606659b598ec7"
+}
+### GET
+GET http://localhost:4000/api/projects/69b065d558cd9145c36921cd/team
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWYxMmVjYmIxNjA2NjU5YjU5OGVjNyIsImlhdCI6MTc3MzE2ODg0MiwiZXhwIjoxNzg4NzIwODQyfQ.suQ26vP9M3jwb9FGscWXIDGIOyM1QtwGt_rsM9rE_JI
+
+
+### DELETE
+DELETE http://localhost:4000/api/projects/69b065a858cd9145c36921c8/team/69959140f2763a17b4801f71
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWYxMmVjYmIxNjA2NjU5YjU5OGVjNyIsImlhdCI6MTc3MzE2ODg0MiwiZXhwIjoxNzg4NzIwODQyfQ.suQ26vP9M3jwb9FGscWXIDGIOyM1QtwGt_rsM9rE_JI

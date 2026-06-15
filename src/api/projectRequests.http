@@ -1,0 +1,128 @@
+
+## PROJECTS
+### POST
+POST http://localhost:4000/api/projects
+Content-Type: application/json
+
+{
+  "projectName": "Website",
+  "clientName": "Adidas",
+  "description": "Website with Remix and Shopify"
+}
+
+### Bearer
+POST http://localhost:4000/api/projects
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTU5MTQwZjI3NjNhMTdiNDgwMWY3MSIsImlhdCI6MTc3NTIxNTYwNywiZXhwIjoxNzkwNzY3NjA3fQ.ba0SC-w7PxFieRKU4gxYpXmwYtwcJ5P8S33Jc95gjag
+
+{
+  "projectName": "website",
+  "clientName": "adidas",
+  "description": "Ecommerce project with Remix and Shopify"
+}
+
+### GET
+GET http://localhost:4000/api/projects
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWYxMmVjYmIxNjA2NjU5YjU5OGVjNyIsImlhdCI6MTc3MzA4MTkwMCwiZXhwIjoxNzg4NjMzOTAwfQ.BJwpjTjY0zMoy2QCws9JSEDsgmpwNhVBW51EBwaPFbw
+
+### GET
+GET http://localhost:4000/api/projects
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTU5MTQwZjI3NjNhMTdiNDgwMWY3MSIsImlhdCI6MTc3MzA4MjQwNywiZXhwIjoxNzg4NjM0NDA3fQ.AtIk9bzDzdJza6kKGePcIAhb4NZ4q0M-Gm12TxwJNSs
+
+### GET
+GET http://localhost:4000/api/projects
+
+### GET
+GET http://localhost:4000/api/projects/69af1016bb1606659b598eba
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTU5MTQwZjI3NjNhMTdiNDgwMWY3MSIsImlhdCI6MTc3NTIxNTYwNywiZXhwIjoxNzkwNzY3NjA3fQ.ba0SC-w7PxFieRKU4gxYpXmwYtwcJ5P8S33Jc95gjag
+
+### update project
+PUT http://localhost:4000/api/projects/69af1016bb1606659b598eba
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTU5MTQwZjI3NjNhMTdiNDgwMWY3MSIsImlhdCI6MTc3NjQwNzMwNSwiZXhwIjoxNzkxOTU5MzA1fQ.F6j-opEYwICDw38aJIRKHu9ENsVWO3kpzYikbzTvzzk
+
+{
+  "projectName": "web 5 updated2",
+  "clientName": "zalando",
+  "description": "Ecommerce project with Remix and Shopify"
+}
+
+### DELETE
+DELETE http://localhost:4000/api/projects/693aed0238b15769e4664d08
+
+### DELETE
+DELETE http://localhost:4000/api/projects/69b065a858cd9145c36921c8
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWYxMmVjYmIxNjA2NjU5YjU5OGVjNyIsImlhdCI6MTc3NjQwNzU0NywiZXhwIjoxNzkxOTU5NTQ3fQ._quMSmGSajzb_gMA8kaJ1fzlD_Wvzwhd5gCdl9CBPC8
+
+### PUT (update)
+## validare ca exista ID si intrarile de date 
+PUT http://localhost:4000/api/projects/69af1016bb1606659b598eba
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWYxMmVjYmIxNjA2NjU5YjU5OGVjNyIsImlhdCI6MTc3MzA4MTkwMCwiZXhwIjoxNzg4NjMzOTAwfQ.BJwpjTjY0zMoy2QCws9JSEDsgmpwNhVBW51EBwaPFbw
+
+{
+  "projectName": "Updated Ecommerce",
+  "clientName": "Updated Adidas",
+  "description": "Updated Description: Ecommerce project with Remix and Shopify"
+}
+### PUT
+PUT http://localhost:4000/api/projects/69af1016bb1606659b598eba
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWYxMmVjYmIxNjA2NjU5YjU5OGVjNyIsImlhdCI6MTc3MzA4MTkwMCwiZXhwIjoxNzg4NjMzOTAwfQ.BJwpjTjY0zMoy2QCws9JSEDsgmpwNhVBW51EBwaPFbw
+
+{
+  "projectName": "Updated web5",
+  "clientName": "Updated zalando",
+  "description": "Updated Description: Ecommerce project with Remix and Shopify"
+}
+
+### TASKS
+POST http://localhost:4000/api/projects/69af1016bb1606659b598eba/tasks
+Content-Type: application/json
+
+{
+  "name": "Define CSS framework",
+  "description": "Find the best CSS framework for this project"
+}
+###
+GET http://localhost:4000/api/projects/69af1016bb1606659b598eba/tasks
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTU5MTQwZjI3NjNhMTdiNDgwMWY3MSIsImlhdCI6MTc3NTIxNTYwNywiZXhwIjoxNzkwNzY3NjA3fQ.ba0SC-w7PxFieRKU4gxYpXmwYtwcJ5P8S33Jc95gjag
+
+GET http://localhost:4000/api/projects/693aed0238b15769e4664d08/tasks/696a59bdcdac656c9d83246a
+
+PUT http://localhost:4000/api/projects/693aed0238b15769e4664d08/tasks/696a59bdcdac656c9d83246a 
+Content-Type: application/json
+
+{
+  "name": "Updated2: Define CSS framework",
+  "description": "Updated: Find the best CSS framework for this project"
+}
+
+POST http://localhost:4000/api/projects/693aed0238b15769e4664d08/tasks
+Content-Type: application/json
+
+{
+  "name": "task 3",
+  "description": "task 3"
+}
+
+DELETE http://localhost:4000/api/projects/693aed0238b15769e4664d08/tasks/696e5157f0515b6fdb4be3a4
+
+POST http://localhost:4000/api/projects/693aed0238b15769e4664d08/tasks/696a59bdcdac656c9d83246a/status
+Content-Type: application/json
+
+{
+  "status": "onHold"
+}
+
+GET http://localhost:4000/api/projects/693aed0238b15769e4664d08/tasks/696a59bdcdac656c9d83246a/status
+
+##
+GET http://localhost:4000/api/projects/69af1016bb1606659b598eba/tasks/69cd70e23ae01c86106753f0
+Content-Type: application/json
+Authorization: token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5OTU5MTQwZjI3NjNhMTdiNDgwMWY3MSIsImlhdCI6MTc3NTIxNTYwNywiZXhwIjoxNzkwNzY3NjA3fQ.ba0SC-w7PxFieRKU4gxYpXmwYtwcJ5P8S33Jc95gjag
